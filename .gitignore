@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+# Do not publish Discord's SDK binary in a public repository.
+app/libs/*.aar
